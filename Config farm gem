@@ -1,0 +1,684 @@
+getgenv().Config = {
+	["Leecher"] = {
+		["Return Lobby if Under Player Count"] = false,
+		["Return Lobby if Loose"] = false,
+		["Player Count"] = 1
+	},
+	["Misc"] = {
+		["Auto Redeem Code"] = false
+	},
+	["Game Finished"] = {
+		["Auto Return Lobby"] = false,
+		["Auto Next"] = false,
+		["Auto Run Joiner Features"] = false,
+		["Return Lobby Failsafe"] = false,
+		["Auto Replay"] = true
+	},
+	["Story Joiner"] = {
+		["Difficulty"] = "Normal",
+		["Auto Join"] = true,
+		["Act"] = "Mastery",
+		["Match Making"] = false,
+		["Map"] = "King's Tomb"
+	},
+	["Regular Challenge Joiner"] = {
+		["Ignore Map"] = {
+			["Flower Forest"] = false,
+			["King's Tomb"] = false,
+			["Rose Kingdom"] = false,
+			["Fairy King Forest"] = false,
+			["School Grounds"] = false
+		},
+		["Auto Join"] = false,
+		["Select Reward"] = {
+			["Sprite"] = false,
+			["Trait Crystal"] = false,
+			["Equipment Lock"] = false,
+			["Equipment Reroll"] = false,
+			["Stat Reroll"] = false,
+			["Stat Lock"] = false
+		},
+		["Match Making"] = false,
+		["Change Gamemode If new Challenge"] = false,
+		["Ignore Effect"] = {
+			["ShortRange"] = false,
+			["BossWaves"] = false,
+			["Mirror"] = false,
+			["Speedy"] = false,
+			["NoFarms"] = false,
+			["Traitless"] = false,
+			["Shielded"] = false,
+			["Resistance"] = false,
+			["UpgradeCap"] = false
+		}
+	},
+	["Auto Play"] = {
+		["Auto Upgrade"] = {
+			["Upgrade Order"] = {
+				["1"] = 1,
+				["3"] = 3,
+				["2"] = 2,
+				["5"] = 5,
+				["4"] = 4,
+				["6"] = 6
+			},
+			["Place and Upgrade"] = false,
+			["Enable"] = false,
+			["Focus on Farm"] = false,
+			["Upgrade Limit"] = {
+				["1"] = 0,
+				["3"] = 0,
+				["2"] = 0,
+				["5"] = 0,
+				["4"] = 0,
+				["6"] = 0
+			},
+			["Upgrade Method"] = "Hotbar left to right (until Max)"
+		},
+		["Place Wave"] = {
+			["1"] = 0,
+			["3"] = 0,
+			["2"] = 0,
+			["5"] = 0,
+			["4"] = 0,
+			["6"] = 0
+		},
+		["Place Limit"] = {
+			["1"] = 0,
+			["3"] = 0,
+			["2"] = 0,
+			["5"] = 0,
+			["4"] = 0,
+			["6"] = 0
+		},
+		["Ignore Place Unit"] = {
+			["Jace"] = false,
+			["Reaper"] = false,
+			["8th Sword"] = false,
+			["Ramen Guy"] = false,
+			["Winged Spirit (Divine)"] = false,
+			["Scissor"] = false,
+			["Hollow"] = false,
+			["String Demon (Awakened)"] = false,
+			["Hollow (Blaze)"] = false,
+			["Cursed Student (True Love)"] = false,
+			["Puppet"] = false,
+			["Bounty Hunter"] = false,
+			["True Saint (Holy)"] = false,
+			["Lady Giant (Envy)"] = false,
+			["Crimson (Brother)"] = false,
+			["Forbidden Teacher"] = false,
+			["Demon Cyborg"] = false,
+			["Crimson"] = false,
+			["Corps Captain"] = false,
+			["Ice Mage"] = false,
+			["Rubber Boy"] = false,
+			["Toy Maker"] = false,
+			["String Demon"] = false,
+			["Water Princess"] = false,
+			["Salmon Sorcerer"] = false,
+			["Curly Brow"] = false,
+			["Bat Spirit"] = false,
+			["Elf Mage (Unleashed)"] = false,
+			["Stone Alchemist"] = false,
+			["Spirit Wolf (Divine)"] = false,
+			["Ice Queen"] = false,
+			["Reishi Archer"] = false,
+			["Flame Emperor (Reincarnate)"] = false,
+			["Lady Giant"] = false,
+			["Greed"] = false,
+			["Flame Emperor"] = false,
+			["Shadow (Divine)"] = false,
+			["Nen Hunter"] = false,
+			["Cursed Student"] = false,
+			["Elf Mage"] = false,
+			["Turret"] = false,
+			["Thunder Shinobi"] = false,
+			["Puppet (Telekinetic)"] = false,
+			["Kid Assassin"] = false,
+			["Salmon Sorcerer (Grade 1)"] = false,
+			["Shadow"] = false,
+			["Carrot"] = false,
+			["Spirit General (Divine)"] = false,
+			["True Saint"] = false,
+			["8th Sword (Berserk)"] = false,
+			["Damu"] = false,
+			["Goose"] = false,
+			["The Hero"] = false,
+			["Reaper (Released)"] = false
+		},
+		["Place Order"] = {
+			["1"] = 1,
+			["3"] = 3,
+			["2"] = 2,
+			["5"] = 5,
+			["4"] = 4,
+			["6"] = 6
+		},
+		["Enable"] = false
+	},
+	["Macros"] = {
+		["Macro"] = "Farm Gem",
+		["Macro Retry Limit"] = 0,
+		["No Ignore Sell Timing"] = true,
+		["Auto Equip"] = false,
+		["Play"] = true,
+		["Ignore Macro Timing"] = true
+	},
+	["Expedition Joiner"] = {
+		["Expedition Auto Play"] = {
+			["Enabled"] = false,
+			["Only Place on Payload"] = false,
+			["Auto Hire Unit"] = {
+				["Enabled"] = false
+			},
+			["Auto Checkpoint Shop"] = {
+				["Enabled"] = false,
+				["Auto Use Tome"] = false,
+				["Tome Trait Priority"] = {
+					["Primordial"] = 16,
+					["Strength 2"] = 5,
+					["Range 1"] = 3,
+					["Forsaken"] = 15,
+					["Limit Breaker"] = 9,
+					["Range 2"] = 7,
+					["Draconic"] = 14,
+					["Bolt"] = 11,
+					["Optics"] = 12,
+					["Speed 1"] = 2,
+					["Precision 1"] = 8,
+					["Enlightenment"] = 4,
+					["Speed 2"] = 6,
+					["Investor"] = 13,
+					["Unbound"] = 17,
+					["Strength 1"] = 1,
+					["Precision 2"] = 10
+				},
+				["Auto Use Repair Hammer"] = false,
+				["Use Repair Hammer at Percent Health"] = 50
+			},
+			["Lane Unit Priority"] = "First",
+			["Payload Unit Priority"] = "Closest",
+			["Focus on Upgrade Farm"] = false
+		},
+		["Auto Collect Orb"] = false,
+		["Difficulty Level"] = 1,
+		["Match Making"] = false,
+		["Auto Extract"] = {
+			["Enabled"] = false,
+			["Node"] = 10
+		},
+		["Expedition Failsafe"] = {
+			["Restart if stuck Node"] = false,
+			["Restart Minute"] = 10
+		},
+		["Auto Join"] = false,
+		["Auto Select Upgrade"] = {
+			["Enable"] = false,
+			["Priority"] = {
+				["[Epic] Terra Penetration"] = 16,
+				["[Rare] Dark Mastery"] = 13,
+				["[Epic] Vital Strikes"] = 15,
+				["[Mythic] Feral Cruelty"] = 39,
+				["[Rare] Iron Flesh"] = 8,
+				["[Mythic] Missile Protocol"] = 37,
+				["[Epic] Dark Penetration"] = 27,
+				["[Mythic] Infectious"] = 38,
+				["[Epic] Flame Penetration"] = 25,
+				["[Legendary] Martyr's Blast"] = 30,
+				["[Legendary] Hemorrhage"] = 31,
+				["[Rare] Venomous Edge"] = 2,
+				["[Epic] Lingering Rot"] = 21,
+				["[Legendary] Bounty Hunter"] = 33,
+				["[Epic] Quickened Blade"] = 18,
+				["[Mythic] Whetstone Cache"] = 35,
+				["[Rare] Hydro Mastery"] = 9,
+				["[Rare] Fortified Cargo"] = 11,
+				["[Epic] Storm Penetration"] = 17,
+				["[Mythic] EXP Collector"] = 40,
+				["[Epic] Gale Penetration"] = 24,
+				["[Rare] Storm Mastery"] = 4,
+				["[Legendary] Bat Cavalry"] = 34,
+				["[Mythic] Momentum"] = 36,
+				["[Rare] Yen Hunger"] = 1,
+				["[Rare] Relentless Pursuit"] = 5,
+				["[Rare] Gale Mastery"] = 10,
+				["[Rare] Terra Mastery"] = 3,
+				["[Legendary] EXP Condenser"] = 32,
+				["[Rare] Neutral Mastery"] = 6,
+				["[Epic] Blood Money"] = 28,
+				["[Rare] Amplifier"] = 14,
+				["[Epic] Extended Reach"] = 26,
+				["[Epic] Overclocked Engine"] = 19,
+				["[Rare] Flame Mastery"] = 12,
+				["[Epic] Hydro Penetration"] = 23,
+				["[Epic] Light Penetration"] = 22,
+				["[Epic] Neutral Penetration"] = 20,
+				["[Legendary] Razor Focus"] = 29,
+				["[Rare] Light Mastery"] = 7
+			},
+			["Priority - Sets"] = {
+				["[Epic] Terra Penetration"] = 16,
+				["[Rare] Dark Mastery"] = 13,
+				["[Epic] Vital Strikes"] = 15,
+				["[Mythic] Feral Cruelty"] = 39,
+				["[Rare] Iron Flesh"] = 8,
+				["[Mythic] Missile Protocol"] = 37,
+				["[Epic] Dark Penetration"] = 27,
+				["[Mythic] Infectious"] = 38,
+				["[Epic] Flame Penetration"] = 25,
+				["[Legendary] Martyr's Blast"] = 30,
+				["[Legendary] Hemorrhage"] = 31,
+				["[Rare] Venomous Edge"] = 2,
+				["[Epic] Lingering Rot"] = 21,
+				["[Legendary] Bounty Hunter"] = 33,
+				["[Epic] Quickened Blade"] = 18,
+				["[Mythic] Whetstone Cache"] = 35,
+				["[Rare] Hydro Mastery"] = 9,
+				["[Rare] Fortified Cargo"] = 11,
+				["[Epic] Storm Penetration"] = 17,
+				["[Mythic] EXP Collector"] = 40,
+				["[Epic] Gale Penetration"] = 24,
+				["[Rare] Storm Mastery"] = 4,
+				["[Legendary] Bat Cavalry"] = 34,
+				["[Mythic] Momentum"] = 36,
+				["[Rare] Yen Hunger"] = 1,
+				["[Rare] Relentless Pursuit"] = 5,
+				["[Rare] Gale Mastery"] = 10,
+				["[Rare] Terra Mastery"] = 3,
+				["[Legendary] EXP Condenser"] = 32,
+				["[Rare] Neutral Mastery"] = 6,
+				["[Epic] Blood Money"] = 28,
+				["[Rare] Amplifier"] = 14,
+				["[Epic] Extended Reach"] = 26,
+				["[Epic] Overclocked Engine"] = 19,
+				["[Rare] Flame Mastery"] = 12,
+				["[Epic] Hydro Penetration"] = 23,
+				["[Epic] Light Penetration"] = 22,
+				["[Epic] Neutral Penetration"] = 20,
+				["[Legendary] Razor Focus"] = 29,
+				["[Rare] Light Mastery"] = 7
+			},
+			["Priority - General"] = {
+				["[Epic] Terra Penetration"] = 16,
+				["[Rare] Dark Mastery"] = 13,
+				["[Epic] Vital Strikes"] = 15,
+				["[Mythic] Feral Cruelty"] = 39,
+				["[Rare] Iron Flesh"] = 8,
+				["[Mythic] Missile Protocol"] = 37,
+				["[Epic] Dark Penetration"] = 27,
+				["[Mythic] Infectious"] = 38,
+				["[Epic] Flame Penetration"] = 25,
+				["[Legendary] Martyr's Blast"] = 30,
+				["[Legendary] Hemorrhage"] = 31,
+				["[Rare] Venomous Edge"] = 2,
+				["[Epic] Lingering Rot"] = 21,
+				["[Legendary] Bounty Hunter"] = 33,
+				["[Epic] Quickened Blade"] = 18,
+				["[Mythic] Whetstone Cache"] = 35,
+				["[Rare] Hydro Mastery"] = 9,
+				["[Rare] Fortified Cargo"] = 11,
+				["[Epic] Storm Penetration"] = 17,
+				["[Mythic] EXP Collector"] = 40,
+				["[Epic] Gale Penetration"] = 24,
+				["[Rare] Storm Mastery"] = 4,
+				["[Legendary] Bat Cavalry"] = 34,
+				["[Mythic] Momentum"] = 36,
+				["[Rare] Yen Hunger"] = 1,
+				["[Rare] Relentless Pursuit"] = 5,
+				["[Rare] Gale Mastery"] = 10,
+				["[Rare] Terra Mastery"] = 3,
+				["[Legendary] EXP Condenser"] = 32,
+				["[Rare] Neutral Mastery"] = 6,
+				["[Epic] Blood Money"] = 28,
+				["[Rare] Amplifier"] = 14,
+				["[Epic] Extended Reach"] = 26,
+				["[Epic] Overclocked Engine"] = 19,
+				["[Rare] Flame Mastery"] = 12,
+				["[Epic] Hydro Penetration"] = 23,
+				["[Epic] Light Penetration"] = 22,
+				["[Epic] Neutral Penetration"] = 20,
+				["[Legendary] Razor Focus"] = 29,
+				["[Rare] Light Mastery"] = 7
+			},
+			["Select Type"] = "Simple",
+			["Upgrade Reroll"] = true
+		},
+		["Auto Continue Checkpoint"] = false,
+		["Auto Select Anvil Stat"] = {
+			["Enable"] = false,
+			["Priority"] = {
+				["EXP Multiplier"] = 9,
+				["Bonus Match Rewards"] = 14,
+				["SPA"] = 4,
+				["Summon Damage"] = 3,
+				["DoT DMG Dealt"] = 10,
+				["Range"] = 5,
+				["Critical Chance"] = 13,
+				["Critical Damage"] = 12,
+				["Archetype Damage"] = 15,
+				["Yen Generation"] = 1,
+				["Summon Health"] = 2,
+				["Payload Health"] = 6,
+				["Element Damage"] = 8,
+				["Follow-Up Damage"] = 7,
+				["Damage"] = 11
+			}
+		},
+		["Auto Restart"] = {
+			["Enabled"] = false,
+			["Node"] = 11
+		},
+		["Auto Expedition Map Route"] = {
+			["Enabled"] = false,
+			["Reward Priority"] = {
+				["Expedition Coin"] = 5,
+				["Cursed Timber"] = 2,
+				["Aqua Shard"] = 6,
+				["Fuel Cell"] = 7,
+				["Equipment Reroll"] = 9,
+				["Equipment Lock"] = 10,
+				["Lush Dirt"] = 3,
+				["Yen"] = 4,
+				["Tome"] = 1,
+				["Equipment Scrap"] = 8
+			}
+		}
+	},
+	["Webhook"] = {
+		["Unit Summoned"] = false,
+		["Stage Finished"] = false
+	},
+	["Auto Join Setting"] = {
+		["Joiner Priority"] = {
+			["Weekly Challenge Joiner"] = 7,
+			["Expedition Joiner"] = 4,
+			["Regular Challenge Joiner"] = 5,
+			["Raid Joiner"] = 2,
+			["Story Joiner"] = 1,
+			["Trial Joiner"] = 0,
+			["Daily Challenge Joiner"] = 6
+		},
+		["Team Equipper"] = {
+			["Enable"] = false,
+			["Auto Join Team"] = {
+				["Weekly Challenge Joiner"] = 0,
+				["Expedition Joiner"] = 0,
+				["Regular Challenge Joiner"] = 0,
+				["Raid Joiner"] = 0,
+				["Story Joiner"] = 0,
+				["Trial Joiner"] = 0,
+				["Daily Challenge Joiner"] = 0
+			}
+		},
+		["Joiner Cooldown"] = 0
+	},
+	["Raid Joiner"] = {
+		["Match Making"] = false,
+		["Auto Join"] = false,
+		["Act"] = "Act 1"
+	},
+	["Lobby"] = {
+		["Expedition Hub"] = {
+			["Gold Mine"] = {
+				["Return Lobby When Fuel Empty"] = false,
+				["Auto Add Fuel"] = false,
+				["Auto Collect"] = false
+			},
+			["Auto Construct"] = {
+				["Enabled"] = false,
+				["Selected Buildings"] = {
+					["Quest Board"] = false,
+					["Expedition Shop"] = false,
+					["Gold Mine"] = false,
+					["Research Lab"] = false,
+					["Expedition Center"] = false,
+					["Resource Drill"] = false,
+					["Armory"] = false,
+					["Training Grounds"] = false
+				}
+			},
+			["Research Lab"] = {
+				["Auto Upgrade Skill Tree"] = false
+			},
+			["Auto Upgrade Building"] = {
+				["Enabled"] = false,
+				["Selected Buildings"] = {
+					["Quest Board"] = false,
+					["Expedition Shop"] = false,
+					["Gold Mine"] = false,
+					["Research Lab"] = false,
+					["Expedition Center"] = false,
+					["Resource Drill"] = false,
+					["Armory"] = false,
+					["Training Grounds"] = false
+				}
+			},
+			["Resource Drill"] = {
+				["Auto Use Geodes"] = false,
+				["Return Lobby When Fuel Empty"] = false,
+				["Auto Add Fuel"] = false,
+				["Auto Collect"] = false
+			}
+		},
+		["Crafter"] = {
+			["Sprite"] = {
+				["SpriteBlue"] = true,
+				["SpriteGreen"] = true,
+				["SpriteRed"] = true,
+				["SpriteRainbow"] = true,
+				["SpriteYellow"] = true,
+				["SpritePink"] = true,
+				["SpritePurple"] = true
+			},
+			["Sprite Limit"] = {
+				["SpriteBlue"] = 50,
+				["SpriteGreen"] = 50,
+				["SpriteRed"] = 50,
+				["SpriteRainbow"] = 25,
+				["SpriteYellow"] = 50,
+				["SpritePink"] = 50,
+				["SpritePurple"] = 50
+			},
+			["Enable"] = true
+		}
+	},
+	["Failsafe"] = {
+		["Teleport Lobby if Player"] = false,
+		["Disable Auto Teleport AFK Chamber"] = true
+	},
+	["Trial Joiner"] = {
+		["Auto Join"] = false
+	},
+	["Weekly Challenge Joiner"] = {
+		["Ignore Map"] = {
+			["Flower Forest"] = false,
+			["King's Tomb"] = false,
+			["Rose Kingdom"] = false,
+			["Fairy King Forest"] = false,
+			["School Grounds"] = false
+		},
+		["Ignore Effect"] = {
+			["ShortRange"] = false,
+			["BossWaves"] = false,
+			["Mirror"] = false,
+			["Speedy"] = false,
+			["NoFarms"] = false,
+			["Traitless"] = false,
+			["Shielded"] = false,
+			["Resistance"] = false,
+			["UpgradeCap"] = false
+		},
+		["Match Making"] = false,
+		["Auto Join"] = false
+	},
+	["Secure"] = {
+		["Random Offset"] = false,
+		["Walk Around"] = false
+	},
+	["Claimer"] = {
+		["Auto Claim Quest Board"] = false,
+		["Auto Claim Quest"] = false,
+		["Auto Claim Index"] = false,
+		["Auto Claim Event"] = false,
+		["Auto Claim Level Milestone"] = false,
+		["Auto Claim Calendar"] = false,
+		["Auto Claim Battlepass"] = false
+	},
+	["Auto Summon Banner"] = {
+		["Standard"] = {
+			["Enabled"] = false,
+			["Teleport Lobby if in Banner"] = false,
+			["Auto Sell Rarity"] = {
+				["Mythic"] = false,
+				["Legendary"] = true,
+				["Shiny Epic"] = false,
+				["Shiny Mythic"] = false,
+				["Epic"] = true,
+				["Shiny Rare"] = true,
+				["Shiny Legendary"] = false,
+				["Rare"] = true
+			},
+			["Unselect if Summoned"] = false
+		},
+		["Mini"] = {
+			["Enabled"] = false,
+			["Teleport Lobby if in Banner"] = false,
+			["Auto Sell Rarity"] = {
+				["Mythic"] = false,
+				["Legendary"] = false,
+				["Shiny Epic"] = false,
+				["Shiny Mythic"] = false,
+				["Epic"] = false,
+				["Shiny Rare"] = false,
+				["Shiny Legendary"] = false,
+				["Rare"] = false
+			},
+			["Unselect if Summoned"] = false
+		}
+	},
+	["Auto Shop"] = {
+		["Gold Shop"] = {
+			["Enabled"] = false
+		},
+		["Expedition Shop"] = {
+			["Enabled"] = false
+		},
+		["Event Shop"] = {
+			["Enabled"] = false
+		},
+		["Raid General Shop"] = {
+			["Enabled"] = false
+		},
+		["Wandering Trader"] = {
+			["Enabled"] = false
+		}
+	},
+	["Gameplay"] = {
+		["Auto Vote Start"] = false,
+		["Auto Sell"] = {
+			["Auto Sell Farm"] = {
+				["Enable"] = true,
+				["Wave"] = 15,
+				["Stage Type"] = {
+					["Villain Invasion"] = true,
+					["Story"] = true,
+					["Event"] = true,
+					["Tower"] = true,
+					["Sandbox"] = true,
+					["Challenge"] = true,
+					["Infinite"] = true,
+					["Expedition"] = true,
+					["Mastery"] = true,
+					["Raid"] = true,
+					["Tournament"] = true,
+					["Unit Trial"] = true
+				}
+			},
+			["Auto Sell Unit"] = {
+				["Enable"] = false,
+				["Wave"] = 1,
+				["Stage Type"] = {
+					["Villain Invasion"] = true,
+					["Story"] = true,
+					["Event"] = true,
+					["Tower"] = true,
+					["Sandbox"] = true,
+					["Challenge"] = true,
+					["Infinite"] = true,
+					["Expedition"] = true,
+					["Mastery"] = true,
+					["Raid"] = true,
+					["Tournament"] = true,
+					["Unit Trial"] = true
+				}
+			}
+		},
+		["Smart Auto Ability"] = {
+			["Enabled"] = false
+		},
+		["Auto Restart"] = {
+			["Enable"] = false,
+			["Wave"] = 1,
+			["Stage Type"] = {
+				["Villain Invasion"] = true,
+				["Story"] = true,
+				["Event"] = true,
+				["Tower"] = true,
+				["Sandbox"] = true,
+				["Challenge"] = true,
+				["Infinite"] = true,
+				["Expedition"] = true,
+				["Mastery"] = true,
+				["Raid"] = true,
+				["Tournament"] = true,
+				["Unit Trial"] = true
+			}
+		},
+		["Auto Skip Wave"] = {
+			["Enable"] = true,
+			["Stage Type"] = {
+				["Villain Invasion"] = true,
+				["Story"] = true,
+				["Event"] = true,
+				["Tower"] = true,
+				["Sandbox"] = true,
+				["Challenge"] = true,
+				["Infinite"] = true,
+				["Expedition"] = true,
+				["Mastery"] = true,
+				["Raid"] = true,
+				["Tournament"] = true,
+				["Unit Trial"] = true
+			},
+			["Stop at Wave"] = 0
+		}
+	},
+	["Daily Challenge Joiner"] = {
+		["Ignore Map"] = {
+			["Flower Forest"] = false,
+			["King's Tomb"] = false,
+			["Rose Kingdom"] = false,
+			["Fairy King Forest"] = false,
+			["School Grounds"] = false
+		},
+		["Ignore Effect"] = {
+			["ShortRange"] = false,
+			["BossWaves"] = false,
+			["Mirror"] = false,
+			["Speedy"] = false,
+			["NoFarms"] = false,
+			["Traitless"] = false,
+			["Shielded"] = false,
+			["Resistance"] = false,
+			["UpgradeCap"] = false
+		},
+		["Match Making"] = false,
+		["Auto Join"] = false
+	},
+	["Performance"] = {
+		["Delete Map"] = false,
+		["Delete Enemies"] = false,
+		["Boost FPS"] = true
+	}
+}
